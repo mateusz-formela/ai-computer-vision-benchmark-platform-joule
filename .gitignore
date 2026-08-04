@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# YOLO models
+*.pt
+
+# Benchmark results
+runs/
+results/
+
+# Test data
+*.mp4
+
+# Temporary files
+*.save*
+
+# Logs / generated data
+*.csv
+
+# Cloudflared package
+*.deb
+
+# Old experiments
+stare/
+
+# Environment
+.env
